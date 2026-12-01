@@ -1,0 +1,35 @@
+OG-01 Go2 veilig opstarten en afsluiten · v0.4 · Credits en licenties
+=====================================================================
+
+Go2-afbeeldingen (img/go2_*.webp)
+---------------------------------
+Gerenderd door Robotica Westpoort (ROC van Amsterdam) uit het 3D-model van de Go2:
+- mujoco_menagerie / unitree_go2 (meshes en MJCF), commit 79a68d43
+- unitree_ros / robots/go2_description (URDF en meshes), commit de7f712
+  (aangeleverd door 3D Ontwerpen & Beugels, ter controle van de houdingen)
+Houdingen «liggen» en «staan»: gewrichtshoeken uit unitree_sdk2, example go2_stand_example.
+Tussenstanden en «scheef»: eigen afleiding (interpolatie en een eigen didactische houding).
+Wijzigingen: houding gezet, eigen kleuren/belichting, gerenderd naar WebP. Het model zelf is niet meegeleverd.
+
+Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics")
+All rights reserved.
+Licentie: BSD 3-Clause. Volledige tekst met voorwaarden en disclaimer:
+- licenties/LICENSE-mujoco_menagerie-unitree_go2.txt
+- licenties/LICENSE-unitree_ros-go2_description.txt
+- licenties/LICENSE-unitree_sdk2.txt (Copyright (c) 2016-2023, voor de houdingswaarden)
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. (Volledige disclaimer: zie de licentiebestanden.)
+
+Deze oefening is niet gemaakt, gecontroleerd of gesteund door Unitree Robotics.
+De naam van de rechthebbende wordt alleen gebruikt als bronvermelding.
+
+Accu en afstandsbediening
+-------------------------
+Eigen tekeningen (naar schetsen van de Engineer), geen productfoto's.
+
+Lettertype
+----------
+Figtree, SIL Open Font License 1.1 (fonts/OFL.txt).
