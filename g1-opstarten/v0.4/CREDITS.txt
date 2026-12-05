@@ -1,0 +1,38 @@
+OG-02 G1 veilig opstarten en afsluiten in de gantry · v0.4 · Credits en licenties
+==================================================================================
+
+G1-afbeeldingen (img/g1_*.webp)
+-------------------------------
+Gerenderd door Robotica Westpoort (ROC van Amsterdam) uit het 3D-model van de G1:
+- unitree_ros / robots/g1_description, g1_29dof_rev_1_0.urdf + meshes (STL), commit de7f712
+Houdingen (slap, tussenstanden, klaarstand, stappen): eigen didactische houdingen, geen Unitree-pose.
+Wijzigingen: houding gezet, eigen kleuren/belichting, gerenderd naar WebP. Het model zelf is niet meegeleverd.
+Opnieuw maken: tools/g1_frames.py -> tools/render-g1/render.mjs -> tools/render-g1/export_webp.py (bronrepo).
+
+Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics")
+All rights reserved.
+Licentie: BSD 3-Clause. Volledige tekst met voorwaarden en disclaimer:
+- licenties/LICENSE-unitree_ros-g1_description.txt
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. (Volledige disclaimer: zie het licentiebestand.)
+
+Deze oefening is niet gemaakt, gecontroleerd of gesteund door Unitree Robotics.
+De naam van de rechthebbende wordt alleen gebruikt als bronvermelding.
+
+Gantry, touw, haak, accu, afstandsbediening, kar en personen
+-------------------------------------------------------------
+Eigen tekeningen, schematisch en niet op schaal. Geen productfoto's.
+De plek van het accuvak op de G1 is niet ingetekend.
+
+Lettertype
+----------
+Figtree, SIL Open Font License 1.1 (fonts/OFL.txt).
+
+Voortgang
+---------
+Badges en open rondes worden alleen in de browser van dit apparaat bewaard
+(localStorage, sleutel rw-oefengames:g1-opstarten:v1). Geen cookies, geen
+persoonsgegevens, niets over het netwerk. Op het rondescherm: «Opnieuw beginnen».
