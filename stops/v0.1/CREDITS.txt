@@ -1,0 +1,26 @@
+OG-03 v0.1 · Stoppen: welke stop en wie? — Credits en licenties
+Robotica Westpoort · MBO College Westpoort (ROC van Amsterdam)
+
+1. Go2-afbeeldingen (img/go2_*.webp)
+   Gerenderd uit de open modellen mujoco_menagerie (unitree_go2) en unitree_ros (go2_description),
+   met houdingen afgeleid van unitree_sdk2.
+   Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics")
+   Licentie: BSD 3-Clause (zie licenties/LICENSE-unitree_ros-go2_description.txt,
+   licenties/LICENSE-mujoco_menagerie-unitree_go2.txt en licenties/LICENSE-unitree_sdk2.txt).
+   THIS SOFTWARE IS PROVIDED "AS IS". Geen goedkeuring of steun van Unitree Robotics.
+
+2. G1-afbeeldingen (img/g1_*.webp)
+   Gerenderd uit het open model unitree_ros (g1_description, g1_29dof_rev_1_0, commit de7f712).
+   Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics")
+   Licentie: BSD 3-Clause (zie licenties/LICENSE-unitree_ros-g1_description.txt).
+   THIS SOFTWARE IS PROVIDED "AS IS". Geen goedkeuring of steun van Unitree Robotics.
+
+3. Hal, mensen en objecten (img/hal_*.webp, beg_*.webp, help_*.webp, pers_*.webp, accu.webp, lader.webp, remote.webp, tafel.webp)
+   Eigen procedurele 3D-modellen van Robotica Westpoort.
+
+4. Lettertype Figtree
+   SIL Open Font License 1.1 (zie fonts/OFL.txt).
+
+5. Lokale opslag
+   Sleutels rw-oefengames:stops:v1 en rw-oefengames:stops:geluid in localStorage.
+   Geen persoonsgegevens, geen cookies, geen netwerkverkeer (CSP connect-src 'none').
