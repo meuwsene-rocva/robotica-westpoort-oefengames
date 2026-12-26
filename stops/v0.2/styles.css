@@ -1,0 +1,175 @@
+@font-face{font-family:Figtree;src:url("fonts/Figtree-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url("fonts/Figtree-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{
+  --rood:#E4002B;--inkt:#1B2230;--navy:#1F2A3A;--antraciet:#36404D;
+  --licht:#EAEDF1;--lijn:#C5CDD6;--muted:#536575;--wit:#FFFFFF;
+  --ok-bg:#E8F5EC;--ok-fg:#0F4A24;
+  --fout-bg:#EEF1F6;--fout-fg:#1F2A3A;
+  --vraag-bg:#FBF6E9;--vraag-fg:#3D3420;
+  --schaduw:0 1px 2px rgba(27,34,48,.12),0 2px 6px rgba(27,34,48,.08);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:#F5F7FA;color:var(--inkt);
+  font-family:Figtree,Arial,sans-serif;font-size:14px;line-height:1.3}
+#app{height:100%;max-height:100%;overflow:hidden;display:flex;flex-direction:column;position:relative;
+  max-width:960px;margin:0 auto;padding:6px 10px 6px;background:#F5F7FA}
+header{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.logo{width:26px;height:26px;flex-shrink:0}
+.merk{flex:1;min-width:0}
+.merk strong{display:block;font-size:12.5px;font-weight:700;line-height:1.1}
+.merk span{display:block;font-size:10.5px;color:var(--muted);line-height:1.15}
+.headeracties{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.geluidknop{display:inline-flex;align-items:center;gap:4px;background:var(--wit);border:1px solid var(--lijn);
+  border-radius:999px;padding:3px 9px;min-height:30px;font-size:11.5px;font-weight:700;cursor:pointer;color:var(--inkt)}
+.geluidknop:hover{border-color:var(--navy)}
+.geluidknop:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.geluidicoon{width:15px;height:15px;flex-shrink:0}
+.badgeteller{font-size:11.5px;font-weight:700;color:var(--inkt);white-space:nowrap;display:inline-flex;align-items:center;gap:4px;
+  background:var(--wit);border:1px solid var(--lijn);border-radius:999px;padding:3px 9px}
+.regel{height:3px;width:40px;background:var(--rood);margin:4px 0 5px;flex-shrink:0;border-radius:2px}
+#hoofd{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+h1{font-size:19px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2{font-size:16px;line-height:1.2;margin:0 0 5px;font-weight:700}
+p{margin:0 0 6px}
+.lead{font-size:14px;color:var(--inkt);margin:0 0 8px}
+.meta{font-size:12.5px;color:var(--muted);margin:0 0 4px}
+button{font-family:Figtree,Arial,sans-serif;color:var(--inkt)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 14px;
+  border-radius:10px;border:1.5px solid var(--lijn);background:var(--wit);font-size:13.5px;font-weight:700;
+  cursor:pointer;box-shadow:var(--schaduw);text-decoration:none}
+.btn:hover{border-color:var(--navy)}
+.btn.primair{background:var(--rood);border-color:var(--rood);color:var(--wit)}
+.btn.primair:hover{filter:brightness(.94)}
+.btn.navy{background:var(--navy);border-color:var(--navy);color:var(--wit)}
+.btn.klein{min-height:34px;padding:5px 10px;font-size:12px;border-radius:8px;box-shadow:none}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* Startscherm */
+.startwrap{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;justify-content:center;max-width:680px}
+.startkaarten{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.startkaart{background:var(--wit);border:1px solid var(--lijn);border-radius:10px;padding:8px 10px;box-shadow:var(--schaduw)}
+.startkaart strong{display:block;font-size:13px;margin-bottom:2px}
+.startkaart span{display:block;font-size:12px;color:var(--muted)}
+.niveaurij{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nivbtn{flex:1;min-width:90px;min-height:44px;border-radius:10px;border:1.5px solid var(--lijn);background:var(--wit);
+  padding:6px 10px;cursor:pointer;text-align:left;box-shadow:var(--schaduw)}
+.nivbtn strong{display:block;font-size:13.5px}
+.nivbtn span{display:block;font-size:11.5px;color:var(--muted)}
+.nivbtn[aria-pressed="true"]{border-color:var(--navy);background:#EBF0F7}
+.nivbtn[disabled]{opacity:.65;cursor:not-allowed}
+
+/* Overzicht / kaarten */
+.voortgangbalk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;
+  background:var(--wit);border:1px solid var(--lijn);border-radius:10px;padding:6px 10px;margin-bottom:6px;flex-shrink:0}
+.voortgangtekst{font-size:12.5px;font-weight:700}
+.opslagmelding{font-size:11.5px;color:var(--vraag-fg);background:var(--vraag-bg);border:1px solid #DFCFA0;border-radius:8px;padding:4px 8px;margin-bottom:5px;flex-shrink:0}
+.rondes{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:6px;flex:1;min-height:0;align-content:start;overflow:hidden}
+.kaart{display:flex;flex-direction:column;justify-content:space-between;text-align:left;min-height:56px;padding:7px 9px;
+  border-radius:10px;border:1.5px solid var(--lijn);background:var(--wit);cursor:pointer;box-shadow:var(--schaduw)}
+.kaart:hover{border-color:var(--navy)}
+.kaart.gehaald{border-color:var(--ok-fg);background:var(--ok-bg)}
+.kaart.stopkaart{border-color:var(--navy);background:#EEF3FA}
+.kaart.stopkaart.gehaald{border-color:var(--ok-fg);background:var(--ok-bg)}
+.kaart .kmeta{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.kaart.gehaald .kmeta{color:var(--ok-fg)}
+.kaart strong{font-size:12.5px;line-height:1.2;margin-top:2px}
+.kaart .kstatus{font-size:11px;color:var(--muted);margin-top:2px}
+.kaart.gehaald .kstatus{color:var(--ok-fg);font-weight:700}
+
+/* Spelscherm (situatie) */
+.spelgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:10px;flex:1;min-height:0;overflow:hidden}
+.scenekolom{display:flex;flex-direction:column;gap:5px;min-height:0;overflow:hidden}
+.sitkop{background:var(--wit);border:1px solid var(--lijn);border-radius:10px;padding:7px 10px;flex-shrink:0;display:flex;align-items:flex-start;gap:8px}
+.siticoon{width:28px;height:28px;flex-shrink:0;border-radius:8px;background:#EEF1F6;display:flex;align-items:center;justify-content:center}
+.sittekstwrap{flex:1;min-width:0}
+.sitlabel{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.sittekst{font-size:13.5px;font-weight:700;line-height:1.25;margin-top:1px}
+.stapbadge{display:inline-block;margin-top:4px;padding:1px 9px;border-radius:999px;background:#1F2A3A;color:#FFFFFF;font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.halwrap{flex:1;min-height:0;background:var(--wit);border:1px solid var(--lijn);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.halwrap svg{width:100%;height:100%;display:block}
+.taglabel{font-size:9px;font-weight:700;fill:#1B2230;font-family:Figtree,Arial,sans-serif}
+.ballontekst{font-size:9.5px;font-weight:700;fill:#1B2230;font-family:Figtree,Arial,sans-serif}
+.led-groen{fill:#16A34A}
+.led-uit{fill:#475569}
+.led-geel{fill:#F59E0B;animation:knipper 1s infinite}
+@keyframes knipper{0%,100%{opacity:1}50%{opacity:.25}}
+
+.keuzekolom{display:flex;flex-direction:column;gap:6px;min-height:0;overflow:hidden}
+.keuzekop{font-size:12.5px;font-weight:700;color:var(--navy);flex-shrink:0}
+.keuzes{display:flex;flex-direction:column;gap:5px;flex-shrink:0}
+.keuzeknop{width:100%;min-height:44px;text-align:left;padding:6px 10px;border-radius:10px;border:1.5px solid var(--lijn);
+  background:var(--wit);cursor:pointer;box-shadow:var(--schaduw);display:flex;flex-direction:column;justify-content:center}
+.keuzeknop:hover{border-color:var(--navy);background:#F8FAFC}
+.keuzeknop strong{font-size:13px;line-height:1.15}
+.keuzeknop span{font-size:11.5px;color:var(--muted);line-height:1.2}
+.keuzeknop.gekozen-goed{border-color:var(--ok-fg);background:var(--ok-bg)}
+.keuzeknop.gekozen-fout{border-color:#7C8B9B;background:var(--fout-bg)}
+
+/* Coach-ballon (NOOIT rood bij een fout) */
+.coach{border-radius:10px;padding:8px 10px;border:1.5px solid var(--lijn);background:var(--wit);flex:1;min-height:0;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:center;gap:4px}
+.coach.vraag{background:var(--vraag-bg);border-color:#D8C58E;color:var(--vraag-fg)}
+.coach.fout{background:var(--fout-bg);border-color:#8A96A3;color:var(--fout-fg)}
+.coach.goed{background:var(--ok-bg);border-color:var(--ok-fg);color:var(--ok-fg)}
+.coachlabel{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.coachtekst{font-size:13px;line-height:1.3}
+.docentbalk{font-size:11.5px;background:#1F2A3A;color:#FFFFFF;border-radius:6px;padding:4px 8px;margin-top:2px}
+.actierij{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:4px;flex-shrink:0}
+
+/* STOP-afspraak */
+.stopgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:10px;flex:1;min-height:0;overflow:hidden}
+.stopkaarten{display:flex;flex-direction:column;gap:6px}
+.stopitem{background:var(--wit);border:1.5px solid var(--lijn);border-radius:10px;padding:7px 10px;display:flex;flex-direction:column;gap:5px;box-shadow:var(--schaduw)}
+.stopitemkop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.stopitemkop strong{font-size:14px}
+.stopitemkop span{font-size:11.5px;color:var(--muted)}
+.stopkeuzerij{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.pillbtn{min-height:34px;padding:4px 9px;border-radius:8px;border:1.5px solid var(--lijn);background:#F8FAFC;font-size:12px;font-weight:700;cursor:pointer}
+.pillbtn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--wit)}
+
+/* Eindscherm */
+.eindkaart{background:var(--wit);border:1.5px solid var(--ok-fg);border-radius:12px;padding:16px;max-width:640px;margin:auto;box-shadow:var(--schaduw)}
+.eindbadge{display:inline-block;background:var(--ok-bg);color:var(--ok-fg);font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+
+/* Onderbalk */
+.balk{display:flex;align-items:center;gap:8px;flex-shrink:0;margin-top:5px;padding-top:4px;border-top:1px solid var(--lijn)}
+.balk .creditslink{margin-left:auto;font-size:12px;color:var(--muted);text-decoration:underline;padding:4px 6px}
+
+/* Dialoog in de pagina (reset / woordenlijst) */
+.overlay{position:absolute;inset:0;background:rgba(27,34,48,.5);display:flex;align-items:center;justify-content:center;padding:12px;z-index:20}
+.dialoog{background:var(--wit);border-radius:12px;padding:14px 16px;max-width:440px;width:100%;max-height:92%;overflow:auto;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.woordenlijst{margin:6px 0 10px;padding:0;list-style:none;display:flex;flex-direction:column;gap:5px}
+.woordenlijst li{font-size:12.5px;border-bottom:1px solid var(--licht);padding-bottom:4px}
+
+/* Credits-pagina */
+.credits{max-width:740px;margin:0 auto;padding:18px 16px;overflow:auto;height:100%}
+.licentie{background:var(--wit);border:1px solid var(--lijn);border-radius:8px;padding:10px;font-size:11.5px;white-space:pre-wrap;overflow:auto}
+
+/* Smal (telefoon vanaf 320 px, alles in 640 px zonder scrollen) */
+@media (max-width:680px){
+  #app{padding:4px 6px}
+  h1{font-size:16px;margin-bottom:4px}
+  .startkaarten{grid-template-columns:1fr;gap:5px}
+  .startkaart{padding:6px 8px}
+  .spelgrid,.stopgrid{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:5px}
+  .halwrap{height:126px;flex:none}
+  .sitkop{padding:5px 7px}
+  .sittekst{font-size:12.5px}
+  .keuzes.vijf{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .keuzes.vijf .keuzeknop:last-child{grid-column:1 / -1}
+  .keuzeknop{min-height:44px;padding:4px 7px}
+  .keuzeknop strong{font-size:12px}
+  .keuzeknop span{font-size:10.5px;display:none}
+  .keuzes.drie .keuzeknop span{display:block}
+  .coach{padding:6px 8px}
+  .coachtekst{font-size:12px}
+  .rondes{grid-template-columns:1fr 1fr;gap:4px}
+  .kaart{min-height:44px;padding:5px 7px}
+  .kaart strong{font-size:11.5px}
+  .kaart .kmeta,.kaart .kstatus{font-size:10px}
+  .stopitem{padding:5px 7px;gap:3px}
+  .pillbtn{min-height:30px;padding:3px 7px;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
